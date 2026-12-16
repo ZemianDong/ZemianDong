@@ -1,0 +1,22 @@
+<img align="right" width="175" src="assets/terminal.jpg" alt="紫色半调印刷风格的复古电脑">
+
+# 你好，我是 Zemian Dong 👋
+
+我是一名喜欢编程的中学生。我把学到的东西写成能跑的小程序，再把代码和笔记放到 GitHub。
+
+最近在做 **Java Web 练习**，也在用 Python 示例理解大语言模型的 **KV Cache**。
+
+[个人网站 ↗](https://zemiandong.github.io/) · [邮件联系 ↗](mailto:zemiandong2010@outlook.com)
+
+<br clear="all">
+
+## 我在写的项目
+
+**[programming-study-notes](https://github.com/ZemianDong/programming-study-notes)**
+
+从基础语法到 Java Web 的学习记录。可以从 [C 基础](https://github.com/ZemianDong/programming-study-notes/blob/main/c-basics/README.zh-CN.md)、[Java 练习](https://github.com/ZemianDong/programming-study-notes/blob/main/java-practice/README.zh-CN.md) 或 [Java Web 项目](https://github.com/ZemianDong/programming-study-notes/blob/main/java-web/README.zh-CN.md) 开始。Web 部分收录了电商流程、分片上传和流式聊天的练习。
+
+## 我在读的开源项目
+
+- **[nano-lmcache](https://github.com/ZemianDong/nano-lmcache)** · Fork。用 Python 示例理解前缀缓存、分块键和淘汰策略。
+- **[LMCache](https://github.com/ZemianDong/LMCache)** · Fork。沿着源码了解 KV Cache 如何为 LLM 推理服务。
