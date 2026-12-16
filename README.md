@@ -14,7 +14,9 @@
 
 **[programming-study-notes](https://github.com/ZemianDong/programming-study-notes)**
 
-从基础语法到 Java Web 的学习记录。可以从 [C 基础](https://github.com/ZemianDong/programming-study-notes/blob/main/c-basics/README.zh-CN.md)、[Java 练习](https://github.com/ZemianDong/programming-study-notes/blob/main/java-practice/README.zh-CN.md) 或 [Java Web 项目](https://github.com/ZemianDong/programming-study-notes/blob/main/java-web/README.zh-CN.md) 开始。Web 部分收录了分片上传和流式聊天的练习。
+这是我从易到难学习编程的记录。从 [C/C++ 基础](https://github.com/ZemianDong/programming-study-notes/blob/main/c-basics/README.zh-CN.md) 的小程序，到 [Java 练习](https://github.com/ZemianDong/programming-study-notes/blob/main/java-practice/README.zh-CN.md) 里的个人信息管理，再到 [Java Web 项目](https://github.com/ZemianDong/programming-study-notes/blob/main/java-web/README.zh-CN.md) 的分片上传和流式聊天，每个阶段都有代码和笔记可看。
+
+[查看完整学习路线 ↗](https://github.com/ZemianDong/programming-study-notes/blob/main/README.zh-CN.md#从易到难的学习路线)
 
 ## 我在读的开源项目
 
