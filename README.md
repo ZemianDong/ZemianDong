@@ -10,6 +10,15 @@
 
 <br clear="all">
 
+## 志愿服务
+
+连续参与 SPML 国际会议志愿服务，在会议支持与学术交流中积累现场协作经验。
+
+<p align="center">
+  <img src="assets/certificates/volunteer-certificate-2025.png" alt="SPML 2025 志愿者证书" width="48%">
+  <img src="assets/certificates/volunteer-certificate-2026.png" alt="SPML 2026 志愿者证书" width="48%">
+</p>
+
 ## 我在写的项目
 
 **[programming-study-notes](https://github.com/ZemianDong/programming-study-notes)**
